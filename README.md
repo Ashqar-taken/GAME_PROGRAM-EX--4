@@ -1,8 +1,8 @@
 # GAME_PROGRAM-EX--# GAME_PROGRAM-EX--4
 # Attach Rifle with character mesh and implementation bullet spawn from Rifle
 
-## Name : Ashqar Ahamed S T
-## Reg No : 212224240018
+### Name : Ashqar Ahamed S T
+### Reg No : 212224240018
 
 
 ## AIM
